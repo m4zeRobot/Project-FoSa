@@ -173,4 +173,118 @@
         }
     }{0}{0}{1}{0}
 
+% --- DRITTE REIHE: Am Seitenursprung anfangen
+\setlength{\rowheight}{110mm}
+
+    % X3) Eigene Zeile für die Überschrift
+    \Tile{X3}{(A2.south west)}{190mm}{8mm}
+    {
+        \titlebf{Belastung in Längsrichtung (Richtung I)}
+    }{0}{0}{0}{0}
+
+    % A3) Erste Kachel unten anbauen
+    \setlength{\cellwidth}{60mm}
+    \Tile{A3}{(X3.south west)}{\cellwidth}{\rowheight}
+    {
+        \vspace{-\TileSep}
+        \titlerm{Wangenbruch $F_\text{w,V}$}\\ \vspace{-0.25mm}
+        \begin{equation*}
+            F_\text{w,V} = K_\text{w}\,\left(b-D\right)\,s~R_\text{m\,I}
+        \end{equation*}%
+        \vspace{-1.5mm}
+        {\scriptsize
+        \begin{align*}
+            F_\text{w,V}  &= \text{Versagenslast (Wangenbruch)} \\
+            K_\text{w}    &= \text{Beiwert}                     \\
+            b             &= \text{Laschenbreite}               \\
+            D             &= \text{Augendurchmesser}            \\
+            s             &= \text{Materialdicke}               \\
+            R_\text{m\,I} &= \text{Zugfestigkeit (Richtung I)}
+        \end{align*}
+        }%
+        \\ \vspace{9mm}
+        \titlerm{Beiwert $K_\text{w}$}\\ \vspace{0.1mm}
+        \includegraphics[width=\cellwidth-2\TileSep]{images/augen-beiwert-kw.pdf}
+    }{0}{1}{0}{0}
+
+    % B3) Zweite Kachel rechts anbauen
+    \setlength{\cellwidth}{65mm}
+    \Tile{B3}{(A3.north east)}{\cellwidth}{\rowheight}
+    {
+        \vspace{-\TileSep}
+        \titlerm{Ausscheren im Scheiten $F_\text{s,V}$} \\ \vspace{-2mm}
+        \begin{equation*}
+            F_\text{s,V} = K_\text{s}~D~s~\min\!
+            \begin{cases}
+                R_\text{m\,I}  \\
+                R_\text{m\,II}
+            \end{cases}
+        \end{equation*}%
+        \vspace{-3mm}
+        {\scriptsize
+        \begin{align*}
+            F_\text{s,V}   &= \text{Versagenslast (Ausscheren im Scheitel)} \\
+            K_\text{s}     &= \text{Beiwert}                                \\
+            D              &= \text{Augendurchmesser}                       \\
+            s              &= \text{Materialdicke}                          \\
+            R_\text{m\,I}  &= \text{Zugfestigkeit (Richtung I)}             \\
+            R_\text{m\,II} &= \text{Zugfestigkeit (Richtung II)}
+        \end{align*}
+        }%
+        \\ \vspace{9mm}
+        \titlerm{Beiwert $K_\text{s}$}\\ \vspace{1mm}
+    }{0}{1}{0}{0}
+
+    % C3) Dritte Kachel rechts anbauen
+    \setlength{\cellwidth}{65mm}
+    \Tile{C3}{(B3.north east)}{\cellwidth}{\rowheight}
+    {
+        \vspace{-\TileSep}
+        \titlerm{Fließbelastung $F_\text{FL,V}$} \\ \vspace{-2mm}
+        \begin{equation*}
+            F_\text{FL,V} = K_\text{f}~\frac{R_\text{p0,2}}{R_\text{m}}~\min\!
+            \begin{cases}
+                F_\text{w,V} \\
+                F_\text{s,V}
+            \end{cases}
+        \end{equation*}%
+        \vspace{-3mm}
+        {\scriptsize
+        \begin{align*}
+            F_\text{FL,V}  &= \text{Versagenslast (Ausscheren im Scheitel)} \\
+            K_\text{f}     &= \text{Beiwert}                                \\
+            R_\text{p0,2}  &= \text{Dehngrenze}                             \\
+            R_\text{m}     &= \text{Zugfestigkeit}                          \\
+            D              &= \text{Augendurchmesser}                       \\
+            s              &= \text{Materialdicke}                          \\
+            R_\text{m\,I}  &= \text{Zugfestigkeit (Richtung I)}             \\
+            R_\text{m\,II} &= \text{Zugfestigkeit (Richtung II)}
+        \end{align*}%
+        \\ \vspace{-25.5mm} \hspace{21mm}
+        {$\left.
+        \begin{array}{r}
+            \phantom{A}\\
+            \phantom{B}
+        \end{array}
+        \right\}$ Min. aus Richt. I \& II}
+        }%
+        \\ \vspace{20.35mm}
+        \titlerm{Beiwert $K_\text{f}$}\\ \vspace{0.1mm}
+        \includegraphics[width=0.96\cellwidth-2\TileSep]{images/augen-beiwert-kf.pdf}\\ \vspace{-2mm}
+        \begin{equation*}
+            ttt
+        \end{equation*}
+    }{0}{0}{0}{0}
+    
+    % D3) Vierte Kachel wieder unten anbauen
+    \setlength{\cellwidth}{190mm}
+    \Tile{D3}{(A3.south west)}{\cellwidth}{20mm}
+    {
+        \raggedright
+        \scriptsize
+        Platten, Stangen \& Freiformschmiedeteile aus Al-Legierung mit {\color{red}$d >$ 12,7\,mm\,: $K_\text{s}$ maximal 2,0} \\[0.6ex]
+        Kurve {\color{red}A}: Formschmiedeteile aus Al-Legierung (LT in Richtung II) \\[0.5ex]
+        Kurve {\color{NavyBlue}B}: Formschmiedeteile, Platten, Stangen aus Al-Legierung (ST in Richtung II); Gesenkschmiedestücke mit Gesenktrennfläche $\bot$ Richtung II
+    }{0}{0}{0}{0}
+
 \end{tikzpicture}
